@@ -1,5 +1,7 @@
 # Agent-Ready Design System & UI Quality Evaluator
 
+[![CI](https://github.com/nazaa-arch/agent-ui-quality-evaluator/actions/workflows/ci.yml/badge.svg)](https://github.com/nazaa-arch/agent-ui-quality-evaluator/actions/workflows/ci.yml) ![Update](https://img.shields.io/badge/label-update%20%7C%202026--12--19-2ea44f) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 TypeScript/Next.js & Python UI quality evaluator and MCP server enforcing design tokens, WCAG contrast ratios, and anti-AI-slop accessibility audits.
 
 Evaluator kualitas UI & server MCP (TypeScript/Next.js + Python) untuk memastikan penggunaan *design tokens*, rasio kontras WCAG 2.1, aksesibilitas HTML/TSX, dan pencegahan teks klise *AI-slop*.
